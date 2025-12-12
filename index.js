@@ -41,7 +41,7 @@ connexLaunch.isEnabled().then((enabled)=>{
 
 let url = 'https://captiveportal.kluniversity.in:8090/login.xml'
  async function checkInternet(){
-    
+      let details = await ask() 
  try{
   let res =  await fetch('https://www.google.com',{timeout:800})
    if(res.ok){
